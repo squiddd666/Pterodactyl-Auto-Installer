@@ -190,3 +190,4 @@ Third-party projects installed by this script (Pterodactyl, phpMyAdmin, eggs, et
 ## Disclaimer
 
 This script modifies system packages, services, databases, and firewall rules. Use only on a server you own, on a fresh or dedicated install, and review the script before running it in production. The author is not affiliated with Pterodactyl Software.
+
